@@ -1,0 +1,77 @@
+/* Organizations for the Rockies Landman Hub. Links checked November 25, 2026.
+   Each group: name + orgs. Each org: n (name), u (url), c (city or "Statewide"/"Regional"/"National"), d (one-sentence description, plain and specific). */
+window.ORG_GROUPS = [
+  { name: "Wyoming: landman associations & education", orgs: [
+    { n:"Wyoming Association of Professional Landmen (WAPL)", u:"https://www.wylandman.org/", c:"Casper", d:"Wyoming's AAPL-affiliated local landman association, running an annual golf tournament, an Oil & Gas Forum, educational events and member scholarships." },
+    { n:"University of Wyoming School of Energy Resources - Professional Land Management", u:"https://www.uwyo.edu/ser/academic-programs/prof-land-mgt.html", c:"Laramie", d:"AAPL-accredited land management concentration in the Energy Resource Management and Development degree, and host of an annual Rocky Mountain landman conference." },
+    { n:"University of Wyoming College of Law", u:"https://www.uwyo.edu/law/", c:"Laramie", d:"Wyoming's only law school, with coursework and faculty in oil and gas, mining, water and public-land law relevant to title and leasing work." }
+  ]},
+  { name: "Wyoming: government - lease sales, records & regulation", orgs: [
+    { n:"Wyoming Office of State Lands and Investments - Mineral Leasing", u:"https://lands.wyo.gov/trust-land-management/mineral-leasing", c:"Cheyenne", d:"Leases state trust minerals and runs online oil and gas lease auctions, with a parcel nomination form, auction notices and lease forms." },
+    { n:"Wyoming State Board of Land Commissioners", u:"https://lands.wyo.gov/boards/state-board-of-land-commissioners", c:"Cheyenne", d:"The five statewide elected officials who approve state trust land lease sale results, rules and royalty decisions; agendas and minutes are posted here." },
+    { n:"Wyoming Oil and Gas Conservation Commission (WOGCC)", u:"https://wogcc.wyo.gov/", c:"Casper", d:"Regulates drilling in Wyoming and posts hearing dockets, orders, spacing and pooling applications, plus well and production data through its data site." },
+    { n:"BLM Wyoming - Oil and Gas Lease Sales", u:"https://www.blm.gov/programs/energy-and-minerals/oil-and-gas/leasing/regional-lease-sales/wyoming", c:"Cheyenne", d:"BLM Wyoming State Office page for its quarterly federal oil and gas lease sales (Wyoming and Nebraska parcels), with sale notices and results." },
+    { n:"Wyoming Secretary of State - Business Division", u:"https://sos.wyo.gov/Business/Default.aspx", c:"Cheyenne", d:"Search Wyoming corporations, LLCs and registered agents to confirm a lessee, assignor or operator entity and its standing." },
+    { n:"Wyoming Department of Revenue - Mineral Tax Division", u:"https://revenue.wyo.gov/", c:"Cheyenne", d:"Administers Wyoming severance and ad valorem taxes on oil, gas and other minerals, and publishes mineral tax guidance and rates." },
+    { n:"Wyoming State Geological Survey", u:"https://www.wsgs.wyo.gov/", c:"Laramie", d:"State geologic agency with free maps, oil and gas field data and interactive maps useful for understanding prospects behind a lease play." },
+    { n:"Wyoming Energy Authority", u:"https://www.wyoenergy.org/", c:"Cheyenne", d:"State energy agency that absorbed the former Wyoming Pipeline Authority, tracking pipeline corridors, energy projects and policy affecting land and right-of-way work." }
+  ]},
+  { name: "Rocky Mountain region: landman associations", orgs: [
+    { n:"Denver Association of Professional Landmen (DAPL)", u:"https://dapldenver.org/", c:"Denver", d:"One of the largest landman associations in the U.S. (founded 1952), offering education breakfasts and luncheons, webinars, a job board, mentoring and the Rockies Bash." },
+    { n:"Montana Association of Professional Landmen (MAPL)", u:"https://maplweb.org/", c:"Billings", d:"AAPL local covering Montana, North Dakota, Wyoming and South Dakota, with a member directory, job and deal listings, and a directory of county recording offices." },
+    { n:"Landman's Association of North Dakota (LAND)", u:"https://www.ndlandman.org/", c:"Statewide", d:"North Dakota's AAPL affiliate for Williston Basin landmen, with a job board, newsletters, a scholarship and a North Dakota/Montana county recorder contact list." },
+    { n:"Utah Association of Professional Landmen", u:"https://utahapl.org/", c:"Statewide", d:"Utah's AAPL-affiliated local association, active since 1951, for landmen working the Uinta, Paradox and other Utah basins." },
+    { n:"New Mexico Landmen's Association", u:"https://www.landman.org/discover-the-land-profession/about-us/local-associations.html", c:"Statewide", d:"AAPL-affiliated local association for New Mexico landmen; it has no website, so this links to AAPL's local association directory for contact details." },
+    { n:"Denver Association of Lease and Title Analysts (DALTA)", u:"https://dalta.wildapricot.org/", c:"Denver", d:"Local group for lease and title analysts that holds educational luncheons and CPLTA exam reviews, often jointly with DAPL." }
+  ]},
+  { name: "Rocky Mountain region: government", orgs: [
+    { n:"Colorado State Land Board - Oil & Gas", u:"https://slb.colorado.gov/lease/oil-gas", c:"Denver", d:"Leases Colorado state trust minerals through online auctions held three times a year, with nomination deadlines, lease forms and auction results." },
+    { n:"Colorado Energy & Carbon Management Commission (ECMC)", u:"https://ecmc.colorado.gov/", c:"Denver", d:"Colorado's oil and gas regulator (formerly COGCC), posting hearing dockets, spacing and pooling orders, permits and well and production data." },
+    { n:"BLM Colorado State Office", u:"https://www.blm.gov/colorado", c:"Lakewood", d:"Manages federal minerals in Colorado and holds quarterly federal oil and gas lease sales when eligible lands are available." },
+    { n:"Utah Trust Lands Administration", u:"https://trustlands.utah.gov/", c:"Salt Lake City", d:"Leases Utah school trust minerals through quarterly oil and gas lease sales and posts tract lists and results." },
+    { n:"Utah Division of Oil, Gas and Mining", u:"https://ogm.utah.gov/", c:"Salt Lake City", d:"Utah's oil and gas regulator, with well records, production data, permits and Board of Oil, Gas and Mining hearing dockets." },
+    { n:"BLM Utah State Office", u:"https://www.blm.gov/utah", c:"Salt Lake City", d:"Manages federal minerals in Utah and announces its quarterly federal oil and gas lease sales and results." },
+    { n:"Montana DNRC Trust Lands - Oil and Gas Leasing", u:"https://dnrc.mt.gov/TrustLand/subsurface-resources/oil-gas-leasing", c:"Helena", d:"Holds four online state trust land oil and gas lease sales a year, with a leasing calendar, nomination application and past sale results." },
+    { n:"Montana Board of Oil and Gas Conservation", u:"https://dnrc.mt.gov/BOGC", c:"Billings", d:"Montana's oil and gas regulator, posting hearing dockets, orders, spacing applications and well data from its Billings office." },
+    { n:"BLM Montana-Dakotas State Office", u:"https://www.blm.gov/montana-dakotas", c:"Billings", d:"Manages federal minerals in Montana, North Dakota and South Dakota and holds the federal oil and gas lease sales for those states." },
+    { n:"North Dakota Department of Trust Lands", u:"https://www.land.nd.gov/", c:"Bismarck", d:"Manages state trust minerals and holds regular online oil and gas lease auctions, and also administers unclaimed property." },
+    { n:"North Dakota Oil and Gas Division", u:"https://www.dmr.nd.gov/oilgas/", c:"Bismarck", d:"North Dakota's oil and gas regulator, with well files, production data, spacing and pooling case dockets and Industrial Commission orders." },
+    { n:"New Mexico State Land Office", u:"https://www.nmstatelands.org/", c:"Santa Fe", d:"Leases New Mexico state trust minerals through monthly online oil and gas lease sales and keeps state lease records." },
+    { n:"New Mexico Oil Conservation Division", u:"https://www.emnrd.nm.gov/ocd/", c:"Santa Fe", d:"New Mexico's oil and gas regulator, with well and production data, permits, and compulsory pooling and spacing hearing dockets and orders." },
+    { n:"BLM New Mexico State Office", u:"https://www.blm.gov/new-mexico", c:"Santa Fe", d:"Manages federal minerals in New Mexico, Oklahoma, Kansas and Texas and holds federal oil and gas lease sales for those states." }
+  ]},
+  { name: "Education & legal", orgs: [
+    { n:"Foundation for Natural Resources and Energy Law (formerly Rocky Mountain Mineral Law Foundation)", u:"https://www.fnrel.org/", c:"Westminster", d:"Nonprofit founded in 1955 that runs the Annual Institute and special institutes on oil and gas, mining and public-land law, and publishes a digital library of institute papers and manuals." },
+    { n:"AAPL Accredited Programs", u:"https://www.landman.org/discover-the-land-profession/accredited-programs.html", c:"National", d:"AAPL's current list of accredited undergraduate and graduate land management programs, including Wyoming, Colorado Mesa and Western Colorado." },
+    { n:"Colorado Mesa University - Energy Management/Landman Program", u:"https://www.coloradomesa.edu/business/degrees/energy-management-landman.html", c:"Grand Junction", d:"AAPL-accredited bachelor's program in energy management with a landman emphasis, close to Piceance and Uinta basin operators." },
+    { n:"Western Colorado University - Energy Management/Landman Program", u:"https://western.edu/program/energy-management/", c:"Gunnison", d:"AAPL-accredited undergraduate energy management program with a landman track in the School of Business." },
+    { n:"Wyoming State Bar - Sections", u:"https://www.wyomingbar.org/for-lawyers/lawyer-resources/sections/", c:"Cheyenne", d:"Directory of Wyoming State Bar practice sections, a starting point for finding Wyoming attorneys who handle title, mineral and real property work." },
+    { n:"Colorado Bar Association - Natural Resources & Energy Law Section", u:"https://www.cobar.org/Sections/Natural-Resources-Energy-Law", c:"Denver", d:"CBA section for oil and gas, mining and water lawyers that holds CLE programs and is a source of Colorado title and mineral counsel." }
+  ]},
+  { name: "Industry associations", orgs: [
+    { n:"Petroleum Association of Wyoming (PAW)", u:"https://pawyo.org/", c:"Casper", d:"Wyoming's main oil and gas trade association, lobbying on state leasing, tax and regulatory issues and publishing industry news." },
+    { n:"Wyoming Mining Association", u:"https://wyomingmining.org/", c:"Cheyenne", d:"Trade association for Wyoming coal, trona, uranium, bentonite and other mining companies, relevant to hard-mineral landmen." },
+    { n:"Colorado Oil & Gas Association (COGA)", u:"https://www.coga.org/", c:"Denver", d:"Colorado's oil and gas trade association, active on ECMC rulemaking, local-government siting rules and industry conferences." },
+    { n:"Western Energy Alliance", u:"https://www.westernenergyalliance.org/", c:"Denver", d:"Regional trade group (formerly IPAMS) advocating for independent producers on federal leasing, BLM rules and public-land access across the West." },
+    { n:"Utah Petroleum Association", u:"https://utahpetroleum.org/", c:"Salt Lake City", d:"Utah's oil and gas trade association, covering state policy, the Uinta Basin and industry education." },
+    { n:"Montana Petroleum Association", u:"https://www.montanapetroleum.org/", c:"Helena", d:"Montana's oil and gas trade association, active on state legislation, taxation and Board of Oil and Gas rules." },
+    { n:"North Dakota Petroleum Council", u:"https://www.ndoil.org/", c:"Bismarck", d:"Represents Bakken and Williston Basin operators and service companies and hosts the annual Williston Basin Petroleum Conference." },
+    { n:"New Mexico Oil & Gas Association (NMOGA)", u:"https://www.nmoga.org/", c:"Santa Fe", d:"New Mexico's oil and gas trade association, covering Permian and San Juan basin policy, State Land Office issues and industry data." },
+    { n:"Rocky Mountain Association of Geologists (RMAG)", u:"https://www.rmag.org/", c:"Denver", d:"Petroleum geology society for the Rockies with luncheon talks, field trips and basin publications that help landmen understand plays." },
+    { n:"NARO Rocky Mountain Chapter", u:"https://naro.wildapricot.org/Chapters/Rocky-Mountain", c:"Regional", d:"Regional chapter of the National Association of Royalty Owners serving mineral owners in Colorado, Wyoming, Utah and New Mexico, with an annual convention in Denver." }
+  ]},
+  { name: "National", orgs: [
+    { n:"American Association of Professional Landmen (AAPL)", u:"https://www.landman.org/", c:"Fort Worth", d:"The national landman association, publishing model forms (Form 610 JOA), Landman magazine, ethics standards and continuing education." },
+    { n:"AAPL Certification (RL, RPL, CPL)", u:"https://www.landman.org/training-certification/certification.html", c:"National", d:"Requirements, exam dates and renewal rules for AAPL's Registered Landman, Registered Professional Landman and Certified Professional Landman credentials." },
+    { n:"AAPL Find a Member", u:"https://www.landman.org/resources/find-a-member.html", c:"National", d:"AAPL member search for locating landmen and brokers by name, company or area." },
+    { n:"AAPL Educational Foundation", u:"https://www.landman.org/discover-the-land-profession/educational-foundation.html", c:"National", d:"AAPL's charitable arm, funding scholarships for students in accredited land programs and land-profession education." },
+    { n:"NAPE", u:"https://napeexpo.com/", c:"Houston", d:"The industry's main prospect and property expo, co-founded by AAPL, where landmen and dealmakers market and buy leases, minerals and prospects." },
+    { n:"National Association of Division Order Analysts (NADOA)", u:"https://nadoa.org/", c:"National", d:"Professional association for division order and revenue analysts, offering the CDOA certification, education and regional seminars." },
+    { n:"National Association of Lease and Title Analysts (NALTA)", u:"https://www.nalta.org/", c:"National", d:"National body for lease and title analysts and the issuer of the Certified Professional Lease and Title Analyst (CPLTA) credential." },
+    { n:"National Association of Royalty Owners (NARO)", u:"https://naro.wildapricot.org/", c:"National", d:"Education and advocacy group for mineral and royalty owners, useful for understanding the owner side of leasing and royalty disputes." },
+    { n:"International Right of Way Association (IRWA)", u:"https://www.irwaonline.org/", c:"National", d:"Professional association for right-of-way agents, offering pipeline and easement courses, the SR/WA designation and local chapters." },
+    { n:"Office of Natural Resources Revenue (ONRR)", u:"https://www.onrr.gov/", c:"Lakewood", d:"Interior agency that collects and audits federal and Indian mineral royalties and publishes federal production and revenue data." },
+    { n:"BLM Mineral & Land Records System (MLRS)", u:"https://mlrs.blm.gov/", c:"National", d:"BLM's public database (successor to LR2000) for searching federal oil and gas lease serial registers, case recordations and land status." },
+    { n:"BLM National Fluids Lease Sale System (NFLSS)", u:"https://nflss.blm.gov/", c:"National", d:"BLM's online system for registering and bidding in federal oil and gas lease sales nationwide." }
+  ]}
+];
