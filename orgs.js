@@ -49,7 +49,7 @@ window.ORG_GROUPS = [
     { n:"Colorado Bar Association - Natural Resources & Energy Law Section", u:"https://www.cobar.org/Sections/Natural-Resources-Energy-Law", c:"Denver", d:"CBA section for oil and gas, mining and water lawyers that holds CLE programs and is a source of Colorado title and mineral counsel." }
   ]},
   { name: "Industry associations", orgs: [
-    { n:"Petroleum Association of Wyoming (PAW)", u:"https://pawyo.org/", c:"Casper", d:"Wyoming's main oil and gas trade association, lobbying on state leasing, tax and regulatory issues and publishing industry news." },
+    { n:"Petroleum Association of Wyoming (PAW)", u:"https://pawyo.org/", x:{ u:"https://pawyo.org/issues/", t:"Where PAW stands: EOR & CCUS, public lands, flaring, taxes and more" }, c:"Casper", d:"Wyoming's main oil and gas trade association, lobbying on state leasing, tax and regulatory issues and publishing industry news." },
     { n:"Wyoming Mining Association", u:"https://wyomingmining.org/", c:"Cheyenne", d:"Trade association for Wyoming coal, trona, uranium, bentonite and other mining companies, relevant to hard-mineral landmen." },
     { n:"Colorado Oil & Gas Association (COGA)", u:"https://www.coga.org/", c:"Denver", d:"Colorado's oil and gas trade association, active on ECMC rulemaking, local-government siting rules and industry conferences." },
     { n:"Western Energy Alliance", u:"https://www.westernenergyalliance.org/", c:"Denver", d:"Regional trade group (formerly IPAMS) advocating for independent producers on federal leasing, BLM rules and public-land access across the West." },
